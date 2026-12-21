@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shii Studies Seminars VIII: Giacomo Favaretto </title>
+    <link href="https://fonts.googleapis.com/css2?family=Gentium+Plus:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="header-content">
+            <div class="logo">
+                <a href="../index.html">Shii Studies Network</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../events.html">Events</a></li>
+                    <li><a href="../members.html">Members</a></li>
+                    <li><a href="https://bsky.app/profile/shiistudiesnet.bsky.social" target="_blank" class="bluesky-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="24" height="24" viewBox="0 0 24 24" style="fill:#FFFFFF;">
+                            <path d="M5.769,3.618C8.291,5.512,11.004,9.352,12,11.412c0.996-2.06,3.709-5.9,6.231-7.793C20.051,2.252,23,1.195,23,4.559	c0,0.672-0.385,5.644-0.611,6.451c-0.785,2.806-3.647,3.522-6.192,3.089c4.449,0.757,5.581,3.265,3.137,5.774	c-4.643,4.764-6.672-1.195-7.193-2.722c-0.095-0.28-0.14-0.411-0.14-0.3c-0.001-0.112-0.045,0.019-0.14,0.3	c-0.521,1.527-2.55,7.486-7.193,2.722c-2.445-2.509-1.313-5.017,3.137-5.774c-2.546,0.433-5.407-0.282-6.192-3.089	C1.385,10.203,1,5.231,1,4.559C1,1.195,3.949,2.252,5.769,3.618L5.769,3.618z"></path>
+                        </svg>
+                    </a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Shii Studies Seminars VIII: Giacomo Favaretto </h1>
+            <p class="event-date">18 January 2027 • 09:00 PDT / 12:00 EDT / 17:00 BST / 18:00 CEST</p>
+            
+            <div class="event-page-content">
+                <div class="event-abstract">
+                    <h2>The Kalbids and the Ismāʿīlī <i>Daʿwa</i>: Religious Allegiance and Political Authority in the Fatimid Mediterranean</h2>
+                    <p>This paper examines the religious dimension of the history of the Kalbid dynasty (Banū Abī al-Ḥusayn), whose members governed Sicily between 948 and 1053 on behalf of the Fatimid imam-caliphs. Although the Kalbids have traditionally been studied within the framework of the political and military history of Islamic Sicily, their relationship with the Ismāʿīlī <i>daʿwa</i> offers a distinctive perspective from which to reassess their historical significance within the wider Fatimid world.</p>
+                    
+                    <p>Drawing particularly on Ismāʿīlī historical and doctrinal sources, the paper traces the relationship between the Kalbid family and the Fatimid <i>daʿwa</i> across different generations and geographical contexts, from the early stages of the Ismāʿīlī movement in North Africa to the period following the end of Kalbid rule in Sicily. Particular attention is devoted to the ways in which religious allegiance informed the dynasty’s identity, political legitimacy, and exercise of authority, as well as to the role played by its members in articulating the Fatimid religious mission in a context characterised by a deeply rooted Sunnī Mālikī tradition.</p>
+                    
+                    <p>By distinguishing the history of the Kalbid family from that of its Sicilian emirate, the paper seeks to situate the dynasty within the broader political and religious landscape of the Fatimid Mediterranean. In doing so, it explores the relationship between religious allegiance, dynastic identity, and political authority, considering the Kalbids as historical actors through whom the interplay between the Fatimid imamate and its provincial representatives can be better understood.</p>
+                </div>
+                
+                <div class="speaker-info">
+                    <h3>Giacomo Favaretto</h3>
+                    <p><strong>PhD in Religious Studies</strong><br>
+                    Università degli studi di Modena e Reggio Emilia</p>
+                    
+                    <p>Giacomo Favaretto is a historian of medieval Islam specialising in Fatimid studies, Ismāʿīlī historiography, and the history of Islamic Sicily. He received his PhD in Religious Studies with distinction from the University of Modena and Reggio Emilia in 2026, with a dissertation entitled The Kalbids: Serving the Fatimids between Cairo and Sicily. In 2024, he was a Visiting Researcher at the Institute of Ismaili Studies in London. In December 2025, he organised the international conference Harmonizing Sources, Reframing Narratives: Islamic Sicily in the Mediterranean Context in Palermo, and in December 2026 he was an invited speaker at the conference Fatimid Sicily: History, Memory, and Legacy at the Institute of Ismaili Studies. His research combines the critical study of Arabic historiographical sources with religious and Mediterranean history, with particular emphasis on the Ismāʿīlī textual tradition and its contribution to understanding political and religious dynamics in the medieval Mediterranean.</p>                    
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="../documents/event1-poster.pdf" class="poster-link">Download Event Poster (PDF)</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2027 Shii Studies Network. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
